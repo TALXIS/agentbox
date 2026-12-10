@@ -102,6 +102,8 @@ jobs:
         with:
           publish-features: "true"
           base-path-to-features: "./src/container/features"
+          # Fixed, so the published addresses (CONTRACT.md) don't follow the repository's name.
+          features-namespace: "talxis/tools-agentbox"
           generate-docs: "false"
           # The vX.Y.Z release tag already records what was published.
           disable-repo-tagging: "true"
@@ -113,6 +115,8 @@ jobs:
         with:
           publish-templates: "true"
           base-path-to-templates: "./src/container/templates"
+          # Fixed, for the same reason as the Features above.
+          templates-namespace: "talxis/tools-agentbox"
           generate-docs: "false"
           disable-repo-tagging: "true"
         env:
